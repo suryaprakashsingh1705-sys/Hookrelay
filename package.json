@@ -1,0 +1,31 @@
+{
+  "name": "hookrelay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Webhook management, inspection, forwarding, and replay platform",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:worker\" \"npm run dev:client\"",
+    "dev:client": "npm --workspace=client run dev",
+    "dev:server": "npm --workspace=server run dev",
+    "dev:worker": "npm --workspace=server run worker:dev",
+    "sample:destination": "npm --workspace=server run sample:destination",
+    "build": "npm --workspace=server run build && npm --workspace=client run build",
+    "test": "npm --workspace=server run test",
+    "test:client": "npm --workspace=client run test",
+    "db:generate": "npm --workspace=server run prisma:generate",
+    "db:validate": "npm --workspace=server run prisma:validate",
+    "db:migrate": "npm --workspace=server run prisma:migrate",
+    "db:deploy": "npm --workspace=server run prisma:migrate:deploy",
+    "db:seed": "npm --workspace=server run prisma:seed",
+    "db:studio": "npm --workspace=server run prisma:studio",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

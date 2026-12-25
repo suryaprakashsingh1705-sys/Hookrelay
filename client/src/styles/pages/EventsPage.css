@@ -1,0 +1,24 @@
+.events-filter-card {
+  margin-bottom: var(--space-5);
+}
+
+.search-input-wrap {
+  position: relative;
+}
+
+.search-input-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.events-method-cell {
+  font-weight: 600;
+}
+
+.events-id-cell {
+  font-size: var(--text-xs);
+}

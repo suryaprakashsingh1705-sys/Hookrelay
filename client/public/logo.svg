@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none">
+  <defs>
+    <linearGradient id="hr_logo_grad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#hr_logo_grad)"/>
+  <circle cx="14.5" cy="14.5" r="2.5" fill="#ffffff"/>
+  <circle cx="25.5" cy="14.5" r="2.5" fill="#ffffff"/>
+  <circle cx="20" cy="25.5" r="2.5" fill="#ffffff"/>
+  <path d="M16.5 16L20 23.5L23.5 16" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 14.5H23" stroke="#e0e7ff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2 2"/>
+  <text x="48" y="26" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.03em">HookRelay</text>
+</svg>

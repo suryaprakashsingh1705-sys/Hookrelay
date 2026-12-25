@@ -1,0 +1,30 @@
+.invitations-card {
+  margin-bottom: var(--space-6);
+  border-color: var(--primary);
+}
+
+.invitation-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border-color);
+  gap: var(--space-3);
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.notification-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.notification-unread {
+  border-left: 4px solid var(--primary);
+}

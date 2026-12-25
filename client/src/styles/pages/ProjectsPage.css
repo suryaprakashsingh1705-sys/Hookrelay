@@ -1,0 +1,26 @@
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.back-link:hover {
+  color: var(--text-primary);
+}
+
+.project-form-container {
+  max-width: 600px;
+}
+
+.endpoint-url-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.endpoint-url-code {
+  font-size: var(--text-xs);
+}
