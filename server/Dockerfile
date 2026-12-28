@@ -7,6 +7,8 @@ COPY prisma ./prisma/
 
 RUN npm ci
 
+
+
 COPY tsconfig.json ./
 COPY src ./src/
 
